@@ -258,7 +258,6 @@ Git log shows each vulnerability fixed in a dedicated commit:
 |---|---|
 | [`security-audit.md`](security-audit.md) | Maps every requirement of the White-Hat secure development reference to the codebase. 14/15 items compliant. |
 | [`cross-tests.md`](cross-tests.md) | Before/after test log — 8 attack replays, all blocked on the hardened build. |
-| [`interview-prep.md`](interview-prep.md) | Q&A study guide (French) covering all design and security decisions. |
 
 ---
 
